@@ -1,7 +1,10 @@
-import std::builtin::os {
+import std::builtin::host {
   Host,
   IoError,
+  Mutex,
+  Semaphore,
   Shutdown,
+  Task,
   TcpAccepted,
   TcpListener,
   TcpRead,
@@ -9,31 +12,26 @@ import std::builtin::os {
   TcpWritten,
   io_message,
   monotonic_clock,
+  mutex_claim,
+  mutex_new,
+  mutex_put,
+  mutex_take_claimed,
   sleep,
+  spawn,
   stderr,
   tcp_accept,
   tcp_close,
   tcp_listen,
   tcp_read,
   tcp_shutdown,
-  tcp_write
+  tcp_write,
+  wait
 }
 import "../../http/src/wire.taut" { parse_lines }
 import std::base { List, Nat }
 import std::list { List }
 import std::text { Text }
 import std::text_ops { Bytes }
-import std::builtin::par {
-  Mutex,
-  Semaphore,
-  Task,
-  mutex_claim,
-  mutex_new,
-  mutex_put,
-  mutex_take_claimed,
-  spawn,
-  wait
-}
 import "../../http/src/bytes.taut" { bytes_eq_ci }
 import "../../http/src/status.taut" { Status }
 import "../../http/src/http.taut" { HttpRequest, reason }

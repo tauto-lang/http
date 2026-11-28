@@ -1,6 +1,7 @@
-import std::builtin::os {
+import std::builtin::host {
   Host,
   IoError,
+  Mutex,
   Shutdown,
   TcpAccepted,
   TcpListener,
@@ -9,6 +10,9 @@ import std::builtin::os {
   TcpWritten,
   io_message,
   monotonic_clock,
+  mutex_claim,
+  mutex_new,
+  mutex_take_claimed,
   sleep,
   stderr,
   stop,
@@ -17,9 +21,9 @@ import std::builtin::os {
   tcp_listen,
   tcp_read,
   tcp_shutdown,
-  tcp_write
+  tcp_write,
+  wait
 }
-import std::builtin::par { Mutex, mutex_claim, mutex_new, mutex_take_claimed, wait }
 import "../../http/src/http.taut" { reason_in, reasons }
 import "conn.taut" { accept_retry_ms }
 

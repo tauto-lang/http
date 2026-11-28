@@ -15,7 +15,7 @@ import std::base { List }
 import std::list { List }
 import std::text { Text }
 import std::text_ops { Text }
-import std::builtin::os { exit, print, stdout }
+import std::builtin::host { exit, print, stdout }
 import "../../../http/src/frame.taut" {
   Chunk,
   Chunks,

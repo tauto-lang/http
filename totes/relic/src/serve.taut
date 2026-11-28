@@ -1,5 +1,4 @@
-import std::builtin::os { Host }
-import std::builtin::par { spawn }
+import std::builtin::host { Host, spawn }
 import "../../http/src/http.taut" { HttpRequest }
 import "conn.taut" { ServeIo, TaskIo, serve_response }
 import "response.taut" { Response }

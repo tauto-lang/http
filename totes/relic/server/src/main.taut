@@ -1,7 +1,7 @@
 import "../../../http/src/status.taut" { Status }
 import "../../src/response.taut" { Response, text_response }
 import "../../src/router.taut" { router }
-import std::builtin::par { spawn }
+import std::builtin::host { spawn }
 import "../../src/conn.taut" { ServeIo, TaskIo }
 import "../../src/serve.taut" { serve }
 

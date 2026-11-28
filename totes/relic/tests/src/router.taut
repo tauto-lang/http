@@ -1,5 +1,4 @@
-import std::builtin::os
-import std::text_ops
+import std::text_ops { Text }
 import "../../examples/todo.taut" { todo_answer }
 import "../../examples/users.taut" { users_answer }
 import "../../examples/guestbook.taut" { guestbook_answer }
