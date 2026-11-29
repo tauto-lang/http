@@ -1,0 +1,12 @@
+// Written by `tauto lock` and `tauto update`: the exact commit and content
+// of each tote fetched from Git. Commit it with the project.
+format = 1
+
+@ totes[] {
+  name = "url"
+  git = "https://github.com/Hihaheho/tauto.git"
+  ref = "refs/heads/main"
+  dir = "totes/url"
+  rev = "sha1:e9a3ff3cb5e0549072b0e52e592ab2c4005e3a42"
+  source = "sha256:d621c10bcc8ffac95f6c7b17eee5acb67316a44bfb70c988f5f006317ef331db"
+}

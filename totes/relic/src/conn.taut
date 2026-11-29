@@ -27,17 +27,17 @@ import std::builtin::host {
   tcp_write,
   wait
 }
-import "../../http/src/wire.taut" { parse_lines }
+import http::wire { parse_lines }
 import std::base { List, Nat }
 import std::list { List }
 import std::text { Text }
 import std::text_ops { Bytes }
-import "../../http/src/bytes.taut" { bytes_eq_ci }
-import "../../http/src/status.taut" { Status }
-import "../../http/src/http.taut" { HttpRequest, reason }
+import http::bytes { bytes_eq_ci }
+import http::status { Status }
+import http::http { HttpRequest, reason }
 import "response.taut" { Response, finish_response, is_head, text_response }
-import "../../http/src/at.taut" { lines_at }
-import "../../http/src/frame.taut" {
+import http::at { lines_at }
+import http::frame {
   Chunks,
   Fed,
   Framing,

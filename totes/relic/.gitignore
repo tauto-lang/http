@@ -3,6 +3,7 @@
 !.gitignore
 
 !/Tauto.eure
+!/Tauto.lock
 !/README.md
 
 !/examples/*.taut

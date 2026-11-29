@@ -7,6 +7,6 @@ format = 1
   git = "https://github.com/Hihaheho/tauto.git"
   ref = "refs/heads/main"
   dir = "totes/url"
-  rev = "sha1:e0b36c2b74e4f252549d2bd58e205ad89af58c08"
-  source = "sha256:a4e9f466afdabbcfe308486deda034cd27d8a17bc7ab94de19e72ff78a965c52"
+  rev = "sha1:e9a3ff3cb5e0549072b0e52e592ab2c4005e3a42"
+  source = "sha256:d621c10bcc8ffac95f6c7b17eee5acb67316a44bfb70c988f5f006317ef331db"
 }

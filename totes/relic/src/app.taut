@@ -1,6 +1,6 @@
-import "../../http/src/http.taut" { HttpRequest }
-import "../../http/src/status.taut" { Status }
-import "../../http/src/wire.taut" { parse_request }
+import http::http { HttpRequest }
+import http::status { Status }
+import http::wire { parse_request }
 import "response.taut" { Response, is_head, response_text, text_response }
 
 // One request in text, the response in text. A request that does not parse is

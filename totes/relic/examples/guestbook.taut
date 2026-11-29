@@ -1,4 +1,4 @@
-import "../../http/src/status.taut" { Status }
+import http::status { Status }
 import "../src/app.taut" { render }
 import "../src/response.taut" { Response, text_response }
 import "../src/router.taut" { router }

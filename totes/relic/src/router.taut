@@ -18,7 +18,7 @@ import std::builtin::macro {
   macro_error
 }
 // The generated code names these with `Syn::global`.
-import "../../http/src/http.taut" { HttpRequest, Method }
+import http::http { HttpRequest, Method }
 import "effects.taut" { answer_request }
 import "path.taut" { path_i64, path_nat, path_text, path_u64, query_value, segments }
 import "response.taut" { Response, method_not_allowed }

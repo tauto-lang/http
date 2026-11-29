@@ -1,9 +1,9 @@
 import std::base { List }
 import std::text { Text }
-import "../../http/src/http.taut" { HttpRequest, Method, headers_valid_text, reason }
-import "../../http/src/status.taut" { Status }
-import "../../http/src/bytes.taut" { bytes_eq_ci }
-import "../../http/src/wire.taut" { keep_unless, without_framing }
+import http::http { HttpRequest, Method, headers_valid_text, reason }
+import http::status { Status }
+import http::bytes { bytes_eq_ci }
+import http::wire { keep_unless, without_framing }
 
 // What a handler returns. The body is `Bytes`: shared, so handing it on is a
 // reference count, not a copy of the bytes. Headers are checked before they

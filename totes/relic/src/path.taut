@@ -1,7 +1,7 @@
 import std::base { Nat }
 import std::text { Text }
-import "../../http/src/percent.taut" { percent_decode }
-import "../../http/src/tsplit.taut" { split_text }
+import http::percent { percent_decode }
+import http::tsplit { split_text }
 
 // Path segments, with every empty piece dropped: those from a leading or trailing `/`
 // and from a doubled one (`/users//1` is two segments).

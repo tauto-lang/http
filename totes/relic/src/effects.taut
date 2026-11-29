@@ -1,4 +1,4 @@
-import "../../http/src/http.taut" { HttpRequest }
+import http::http { HttpRequest }
 import "response.taut" { Response, prepend_headers }
 
 // What a handler asks of the request. `handler` from `router!` answers all

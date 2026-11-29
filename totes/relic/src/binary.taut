@@ -24,7 +24,7 @@ import std::builtin::host {
   tcp_write,
   wait
 }
-import "../../http/src/http.taut" { reason_in, reasons }
+import http::http { reason_in, reasons }
 import "conn.taut" { accept_retry_ms }
 
 // A small HTTP/1.1 server for immutable binary assets. One request per connection.
