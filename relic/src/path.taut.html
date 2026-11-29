@@ -3,8 +3,8 @@
 <nav><a href="../index.html">index</a> / src/path.taut</nav>
 <pre><code><a class="ln" id="L1" href="#L1">1</a><span class="kw">import</span> std::base { <span class="ty">Nat</span> }
 <a class="ln" id="L2" href="#L2">2</a><span class="kw">import</span> std::text { <span class="ty">Text</span> }
-<a class="ln" id="L3" href="#L3">3</a><span class="kw">import</span> <span class="str">&quot;../../http/src/percent.taut&quot;</span> { percent_decode }
-<a class="ln" id="L4" href="#L4">4</a><span class="kw">import</span> <span class="str">&quot;../../http/src/tsplit.taut&quot;</span> { split_text }
+<a class="ln" id="L3" href="#L3">3</a><span class="kw">import</span> http::percent { percent_decode }
+<a class="ln" id="L4" href="#L4">4</a><span class="kw">import</span> http::tsplit { split_text }
 <a class="ln" id="L5" href="#L5">5</a>
 <a class="ln" id="L6" href="#L6">6</a><span class="com">// Path segments, with every empty piece dropped: those from a leading or trailing `/`</span>
 <a class="ln" id="L7" href="#L7">7</a><span class="com">// and from a doubled one (`/users//1` is two segments).</span>

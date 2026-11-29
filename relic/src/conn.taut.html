@@ -30,17 +30,17 @@
 <a class="ln" id="L27" href="#L27">27</a>  tcp_write,
 <a class="ln" id="L28" href="#L28">28</a>  wait
 <a class="ln" id="L29" href="#L29">29</a>}
-<a class="ln" id="L30" href="#L30">30</a><span class="kw">import</span> <span class="str">&quot;../../http/src/wire.taut&quot;</span> { parse_lines }
+<a class="ln" id="L30" href="#L30">30</a><span class="kw">import</span> http::wire { parse_lines }
 <a class="ln" id="L31" href="#L31">31</a><span class="kw">import</span> std::base { <span class="ty">List</span>, <span class="ty">Nat</span> }
 <a class="ln" id="L32" href="#L32">32</a><span class="kw">import</span> std::list { <span class="ty">List</span> }
 <a class="ln" id="L33" href="#L33">33</a><span class="kw">import</span> std::text { <span class="ty">Text</span> }
 <a class="ln" id="L34" href="#L34">34</a><span class="kw">import</span> std::text_ops { <span class="ty">Bytes</span> }
-<a class="ln" id="L35" href="#L35">35</a><span class="kw">import</span> <span class="str">&quot;../../http/src/bytes.taut&quot;</span> { bytes_eq_ci }
-<a class="ln" id="L36" href="#L36">36</a><span class="kw">import</span> <span class="str">&quot;../../http/src/status.taut&quot;</span> { <span class="ty">Status</span> }
-<a class="ln" id="L37" href="#L37">37</a><span class="kw">import</span> <span class="str">&quot;../../http/src/http.taut&quot;</span> { <span class="ty">HttpRequest</span>, reason }
+<a class="ln" id="L35" href="#L35">35</a><span class="kw">import</span> http::bytes { bytes_eq_ci }
+<a class="ln" id="L36" href="#L36">36</a><span class="kw">import</span> http::status { <span class="ty">Status</span> }
+<a class="ln" id="L37" href="#L37">37</a><span class="kw">import</span> http::http { <span class="ty">HttpRequest</span>, reason }
 <a class="ln" id="L38" href="#L38">38</a><span class="kw">import</span> <span class="str">&quot;response.taut&quot;</span> { <span class="ty">Response</span>, finish_response, is_head, text_response }
-<a class="ln" id="L39" href="#L39">39</a><span class="kw">import</span> <span class="str">&quot;../../http/src/at.taut&quot;</span> { lines_at }
-<a class="ln" id="L40" href="#L40">40</a><span class="kw">import</span> <span class="str">&quot;../../http/src/frame.taut&quot;</span> {
+<a class="ln" id="L39" href="#L39">39</a><span class="kw">import</span> http::at { lines_at }
+<a class="ln" id="L40" href="#L40">40</a><span class="kw">import</span> http::frame {
 <a class="ln" id="L41" href="#L41">41</a>  <span class="ty">Chunks</span>,
 <a class="ln" id="L42" href="#L42">42</a>  <span class="ty">Fed</span>,
 <a class="ln" id="L43" href="#L43">43</a>  <span class="ty">Framing</span>,

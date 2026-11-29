@@ -3,10 +3,10 @@
 <nav><a href="../index.html">index</a> / src/response.taut</nav>
 <pre><code><a class="ln" id="L1" href="#L1">1</a><span class="kw">import</span> std::base { <span class="ty">List</span> }
 <a class="ln" id="L2" href="#L2">2</a><span class="kw">import</span> std::text { <span class="ty">Text</span> }
-<a class="ln" id="L3" href="#L3">3</a><span class="kw">import</span> <span class="str">&quot;../../http/src/http.taut&quot;</span> { <span class="ty">HttpRequest</span>, <span class="ty">Method</span>, headers_valid_text, reason }
-<a class="ln" id="L4" href="#L4">4</a><span class="kw">import</span> <span class="str">&quot;../../http/src/status.taut&quot;</span> { <span class="ty">Status</span> }
-<a class="ln" id="L5" href="#L5">5</a><span class="kw">import</span> <span class="str">&quot;../../http/src/bytes.taut&quot;</span> { bytes_eq_ci }
-<a class="ln" id="L6" href="#L6">6</a><span class="kw">import</span> <span class="str">&quot;../../http/src/wire.taut&quot;</span> { keep_unless, without_framing }
+<a class="ln" id="L3" href="#L3">3</a><span class="kw">import</span> http::http { <span class="ty">HttpRequest</span>, <span class="ty">Method</span>, headers_valid_text, reason }
+<a class="ln" id="L4" href="#L4">4</a><span class="kw">import</span> http::status { <span class="ty">Status</span> }
+<a class="ln" id="L5" href="#L5">5</a><span class="kw">import</span> http::bytes { bytes_eq_ci }
+<a class="ln" id="L6" href="#L6">6</a><span class="kw">import</span> http::wire { keep_unless, without_framing }
 <a class="ln" id="L7" href="#L7">7</a>
 <a class="ln" id="L8" href="#L8">8</a><span class="com">// What a handler returns. The body is `Bytes`: shared, so handing it on is a</span>
 <a class="ln" id="L9" href="#L9">9</a><span class="com">// reference count, not a copy of the bytes. Headers are checked before they</span>
